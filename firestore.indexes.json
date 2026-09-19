@@ -1,0 +1,13 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "Articles",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "vendeurUid", "order": "ASCENDING" },
+        { "fieldPath": "dateAjout", "order": "DESCENDING" }
+      ]
+    }
+  ],
+  "fieldOverrides": []
+}
